@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+keys.md
+*.exe
+sessions/
+trading/
+**/.DS_Store
+*.log
+rustup-init.exe

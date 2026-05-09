@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "polymarket": {
+      "command": "python",
+      "args": ["C:/Users/Khesh/Desktop/polymarket/polymarket_mcp.py"]
+    }
+  }
+}
